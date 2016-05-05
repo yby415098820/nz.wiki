@@ -1,4 +1,5 @@
 Welcome to the nz wiki!
+
 the ios link:
 name :"全民枪火2.0 突击"
 https://itunes.apple.com/cn/app/quan-min-qiang-huo2.0-tu-ji!/id1003699870?mt=8
