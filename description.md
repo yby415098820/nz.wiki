@@ -7,7 +7,7 @@ the android link:`
 name: "全民突突突"
 https://play.google.com/store/apps/details?id=com.hgtt.com.mi
 
-totally **200,000** users play my game in ios,over 30,000 users played my game on android platform.
+totally **200,000** users play my game in ios,over new 30,000 users added in every month who played my game on android platform.
 
 
 
